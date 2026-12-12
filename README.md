@@ -1,6 +1,6 @@
 Hi, I'm Radit Firansah 👋
 
-<p align="center">   <img src="https://github.com/Raditfiransah.png" width="180" style="border-radius: 50%;" /> </p>
+<p align="center">   <img src="https://github.com/Raditfiransah.png" width="400" style="border-radius: 50%;" /> </p>
 
 <p align="center">   <b>Random Person</b> </p>
 
